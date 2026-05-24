@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "nodemon src/index.js",
     "start": "node src/index.js",
+    "build": "echo \"no build step\"",
     "seed": "node src/seed.js",
     "migrate": "node src/migrate.js"
   },
